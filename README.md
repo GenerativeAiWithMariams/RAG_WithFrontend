@@ -32,7 +32,6 @@ Maryam's AI is a production-grade, full-stack Retrieval-Augmented Generation (RA
 *   **Lucide React** - Crisp, modern iconography
 
 ---
-
 ## 🚀 Getting Started
 
 ### Prerequisites
